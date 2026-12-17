@@ -33,7 +33,7 @@ Try this simple example first:
 ctp -i '[{"name":"Alice","score":95},{"name":"Bob","score":82}]'
 ```
 
-![Basic Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@master/static-resources/1.quick-print.v4.png)
+![Basic Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@main/static-resources/1.quick-print.v4.png)
 
 You can also pipe JSON data from other commands:
 
@@ -42,7 +42,7 @@ You can also pipe JSON data from other commands:
 echo '[{"name":"Alice","role":"Developer"},{"name":"Bob","role":"Designer"}]' | ctp -s
 ```
 
-![Pipe Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@master/static-resources/2.pipe-data.v1.png)
+![Pipe Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@main/static-resources/2.pipe-data.v1.png)
 
 ### Using Table Options
 
@@ -62,7 +62,7 @@ ctp -i '[
   ]
 }'
 ```
-![Complex Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@master/static-resources/3.complex-example1.v1.png)
+![Complex Example](https://cdn.jsdelivr.net/gh/console-table-printer/table-printer-cli@main/static-resources/3.complex-example1.v1.png)
 
 ## Detailed Usage
 
@@ -79,4 +79,4 @@ Options:
 
 ## License
 
-[MIT](https://github.com/console-table-printer/table-printer-cli/blob/master/LICENSE)
+[MIT](https://github.com/console-table-printer/table-printer-cli/blob/main/LICENSE)
