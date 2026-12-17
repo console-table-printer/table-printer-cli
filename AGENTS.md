@@ -139,7 +139,7 @@ Package-sensitive fields:
 - `bin.ctp`: `dist/index.js`
 - `files`: `dist` with test exclusions
 
-Releases are handled by semantic-release on `main` and `master`. The release workflow builds the package and publishes through npm provenance.
+Releases are handled by semantic-release on `main`. The release workflow builds the package and publishes through npm provenance.
 
 ## Common Pitfalls
 
